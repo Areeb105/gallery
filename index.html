@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img{
+            width: 300px;
+            border: 2px solid red;
+            border-radius: 30px;
+            margin: 10px;
+            flex-grow: 1;
+            opacity: 0.5;
+             transition: width 0.5s ease, opacity 0.5s ease;
+            
+        }
+        img:hover{
+            opacity: 1;
+            width: 400px;
+        }
+        .flexcontainer{
+            display: flex;
+            flex-wrap: wrap;
+        }
+        h1{
+            border: 1px solid red;
+            background-color: crimson;
+            color: white;
+            text-align: center;
+            padding: ;
+        }
+    </style>
+</head>
+<body>
+    <h1>GALLERY</h1>
+    <div class="flexcontainer">
+        <img src="img1.jpg" alt="">
+        <img src="img2.jpg" alt="">
+        <img src="img3.jpg" alt="">
+        <img src="img4.jpg" alt="">
+        <img src="img5.jpg" alt="">
+        <img src="img6.jpg" alt="">
+        <img src="img7.jpg" style="flex-grow: unset "alt="">
+    </div>
+</body>
+</html>
